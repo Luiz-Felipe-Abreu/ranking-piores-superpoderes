@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: 'postgres:latest'
+    container_name: postgres_a
+    environment:
+      - 'POSTGRES_DB=SuperPoderesLista'
+      - 'POSTGRES_PASSWORD=Super'
+      - 'POSTGRES_USER=Super'
+    ports:
+      - '5432:5432'
